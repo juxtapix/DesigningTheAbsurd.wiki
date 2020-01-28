@@ -20,7 +20,7 @@ This is a production heavy four-credit course, where students will learn about i
 - Goals and Requirements
 - Introduction to Absurd Thinking
 - In-Class Exercise: Absurd-Invention-Telephone
-- Assignment: Phone Add-on  _Due: 02/19 **Week 4**_
+- Assignment: Phone Add-on *Due: 02/19/20 Week 4*
 
 ### #2: Chindogu (02/05/20)
 - Chindogu Tenets
@@ -34,7 +34,7 @@ This is a production heavy four-credit course, where students will learn about i
 ### #4: Intro to Form & Pin-up (02/19/20)
 - Understanding and dissecting form
 - Pinup: Phone add-on assignment
-- Assignment: Remote controlled Due: Week 7 (03/11)
+- Assignment: Remote controlled *Due: 03/11/20 Week 7*
 
 ### #5: Design Foundation (02/26/20)
 - Principals of Design
@@ -51,7 +51,7 @@ This is a production heavy four-credit course, where students will learn about i
 
 ### #7: Critique (03/11/20)
 - Presentation: Remote Controlled
-- Assignment: All In One Brand Due: Week 11 (04/15)
+- Assignment: All In One Brand *Due: 04/15/20 Week 11*
 
 
 ### #8: Absurd Forms (03/25/19)
@@ -65,11 +65,11 @@ This is a production heavy four-credit course, where students will learn about i
 
 ### #10: Details (04/01/20)
 - The devil is in the details
-- DEMO: Details and Graphics (UV / FOIL / etc)
+- DEMO: Detail and Graphics (UV / FOIL / etc)
 
 ### #11: Critique (04/15/20)
 - Presentation and Critique: Same Brand Chindogu
-- Assignment: Wearable Due: Week 14 (05/06)
+- Assignment: Wearable *Due: 05/06/20 Week 14*
 
 ### #12: Prosthetics & Appendages (04/22/20)
 - Aesthetics / Usability / Prosthetics
@@ -90,8 +90,8 @@ This is a production heavy four-credit course, where students will learn about i
 Prerequisites include an open mind, the drive to make, and physical computing.
 
 **Assessment**  
-Class Participation: 40%  
-Assignments: 60%  
+Class Participation: **40%**  
+Assignments: **60%**   
    
 More than two absences will result in a failing grade. Arriving to two classes more than 15 minutes late counts as an absence. Please notify me as early as possible if you are unable to come to class. Assignments should be posted online 24h before the class.
 
