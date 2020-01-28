@@ -65,7 +65,7 @@ This is a production heavy four-credit course, where students will learn about i
 
 ### #10: Details (04/01/20)
 - The devil is in the details
-- DEMO: Detail and Graphics (UV / FOIL / etc)
+- DEMO: Details and Graphics (UV / FOIL / etc)
 
 ### #11: Critique (04/15/20)
 - Presentation and Critique: Same Brand Chindogu
