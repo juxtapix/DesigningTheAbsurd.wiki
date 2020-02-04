@@ -29,7 +29,7 @@ This is a production heavy four-credit course, where students will learn about i
 
 ### #3: Ideation (02/12/20)
 - Design Fiction / Speculative Design
-- In-Class Workshop: Dollar Store Ideation
+- In-Class Workshop: Ideation
 
 ### #4: Intro to Form & Pin-up (02/19/20)
 - Understanding and dissecting form
