@@ -20,7 +20,7 @@ This is a production heavy four-credit course, where students will learn about i
 - Goals and Requirements
 - Introduction to Absurd Thinking
 - In-Class Exercise: Absurd-Invention-Telephone
-- Assignment: Phone Add-on *Due: 02/19/20 Week 4*
+- [Assignment:](https://github.com/juxtapix/DesigningTheAbsurd/wiki/01.-Absurd-Design#assignment) Phone Add-on *Due: 02/19/20 Week 4*
 
 ### #2: Chindogu (02/05/20)
 - Chindogu Tenets
