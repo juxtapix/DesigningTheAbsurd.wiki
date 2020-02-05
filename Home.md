@@ -25,7 +25,7 @@ This is a production heavy four-credit course, where students will learn about i
 ### #2: Chindogu (02/05/20)
 - Chindogu Tenets
 - In-Class Workshop: Intro to DTMF
-- Skill Building (Mini-Assignment)
+- [Skill Building (Mini-Assignment)](https://github.com/juxtapix/DesigningTheAbsurd/wiki/02.-Chindogu#mini-assignment)
 
 ### #3: Ideation (02/12/20)
 - Design Fiction / Speculative Design
