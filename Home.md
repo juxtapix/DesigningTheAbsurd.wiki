@@ -34,7 +34,7 @@ This is a production heavy four-credit course, where students will learn about i
 ### #4: Intro to Form & Pin-up (02/19/20)
 - Understanding and dissecting form
 - Pinup: Phone add-on assignment
-- [Assignment:](https://github.com/juxtapix/DesigningTheAbsurd/wiki/04.-Intro-to-Form/_edit#assignment) Remote controlled *Due: 03/11/20 Week 7*
+- [Assignment:](https://github.com/juxtapix/DesigningTheAbsurd/wiki/04.-Intro-to-Form#assignment) Remote controlled *Due: 03/11/20 Week 7*
 
 ### #5: Design Foundation (02/26/20)
 - Principals of Design
