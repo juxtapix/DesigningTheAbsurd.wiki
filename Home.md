@@ -51,7 +51,7 @@ This is a production heavy four-credit course, where students will learn about i
 
 ### #7: Critique (03/11/20)
 - Presentation: Remote Controlled
-- [Skill Building (Mini-Assignment)](https://github.com/juxtapix/DesigningTheAbsurd/wiki/_new#mini-assignment)
+- [Skill Building (Mini-Assignment)](https://github.com/juxtapix/DesigningTheAbsurd/wiki/07.-Critique#mini-assignment)
 
 
 ### #8: Absurd Forms (03/25/19)
