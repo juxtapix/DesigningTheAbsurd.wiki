@@ -51,13 +51,12 @@ This is a production heavy four-credit course, where students will learn about i
 
 ### #7: Critique (03/11/20)
 - Presentation: Remote Controlled
-- Assignment: All In One Brand *Due: 04/15/20 Week 11*
+- [Skill Building (Mini-Assignment)](https://github.com/juxtapix/DesigningTheAbsurd/wiki/_new#mini-assignment)
 
 
 ### #8: Absurd Forms (03/25/19)
 - Radical Design / Memphis Group / Studio Alchimia
 - Readymades
-- Skill Building (Mini-Assignment)
 
 ### #9: Absurd Functions (04/08/20)
 - Absurd ways of doing things / Doing things the hard way
