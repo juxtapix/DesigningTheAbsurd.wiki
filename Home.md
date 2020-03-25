@@ -1,9 +1,8 @@
 # Designing The Absurd
 
-Pedro Oliveira  
-pedro.itp(at)nyu.edu  
-NYU ITP, Spring 2020  
-Wednesday 3:20-5:50pm  
+Pedro Oliveira   
+pedro.itp(at)nyu.edu   
+NYU ITP, Spring 2020   
 
 ## Overview
 
@@ -12,6 +11,8 @@ Inspired by the Japanese art of Chindōgu, this class will introduce a playful a
 In this 14-week studio format class, students will develop gadgets, inventions, and electronic devices that present absurd solutions to problems, while learning concepts and techniques of design ideation, prototyping, model making, CMF (color, material, and finishes), and manufacturing.
 
 This is a production heavy four-credit course, where students will learn about industrial design and tangible interactions.
+
+:warning: **NOTE: This Syllabus was updated for remote instruction**
 
 
 ## Syllabus
@@ -54,33 +55,42 @@ This is a production heavy four-credit course, where students will learn about i
 - [Skill Building (Mini-Assignment)](https://github.com/juxtapix/DesigningTheAbsurd/wiki/07.-Critique#mini-assignment)
 
 
-### #8: Absurd Forms (03/25/19)
-- Radical Design / Memphis Group / Studio Alchimia
-- Readymades
+---
 
-### #9: Absurd Functions (04/08/20)
-- Absurd ways of doing things / Doing things the hard way
-- DEMO: Flexures / Actuators / Delrin Techniques / Inserts
+###  SPRING BREAK
 
-### #10: Details (04/01/20)
-- The devil is in the details
-- DEMO: Details and Graphics (UV / FOIL / etc)
+---
 
-### #11: Critique (04/15/20)
-- Presentation and Critique: Same Brand Chindogu
-- Assignment: Wearable *Due: 05/06/20 Week 14*
+# Remote Classes
 
-### #12: Prosthetics & Appendages (04/22/20)
+### #8: Prosthetics & Appendages (03/25/19)
 - Aesthetics / Usability / Prosthetics
 - Ergonomics (Physical / Cognitive)
 - DEMO: Thermoplastic / Worbla / Splinting Material
+- [Assignment:]() Absurd Wearable *Due: 04/08/20 Week 10*
+
+### #9: Absurd Forms (04/01/20)
+- Radical Design / Memphis Group / Studio Alchimia
+- Readymades
+
+### #10: Remote Pin-UP & Demo (04/08/20)
+- Pin-up and discussion: Absurd Wearable
+- [Assignment:]()
+
+### #11: Absurd Functions (04/15/20)
+- Absurd ways of doing things / Doing things the hard way
+- DEMO: Flexures / Actuators / Delrin Techniques / Inserts
+
+### #12: Details (04/22/20)
+- The devil is in the details
+- DEMO: Details and Graphics (UV / FOIL / etc)
 
 ### #13: Absurd Interactions (04/29/20)
 - User Experience / Interaction Design / Interfaces
 - Work Session / Help Session
 
-### #14: Pin-up (05/06/20)
-- Pin-up and discussion: Wearable
+### #14: Remote Pin-UP (05/06/20)
+- Pin-up and discussion
 
 
 ## Requirements
