@@ -67,7 +67,7 @@ This is a production heavy four-credit course, where students will learn about i
 - Aesthetics / Usability / Prosthetics
 - Ergonomics (Physical / Cognitive)
 - DEMO: Thermoplastic / Worbla / Splinting Material
-- [Assignment:]() Absurd Wearable *Due: 04/08/20 Week 10*
+- [Assignment:](https://github.com/juxtapix/DesigningTheAbsurd/wiki/08.-Prosthetics-&-Appendages#assignment) Absurd Wearable *Due: 04/08/20 Week 10*
 
 ### #9: Absurd Forms (04/01/20)
 - Radical Design / Memphis Group / Studio Alchimia
