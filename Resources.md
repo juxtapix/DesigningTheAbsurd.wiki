@@ -1,6 +1,6 @@
-## Prototyping Kit
+## Model Making
 
-### Model Making
+### Prototyping Kit
 
 _Cardboard_
 - [Corrugated](https://www.dickblick.com/products/utrecht-corrugated-cardboard/)
@@ -29,3 +29,20 @@ _Mechanisms_
 - [Worbla - black or tan](https://www.dickblick.com/products/worblas-finest-art/)
 - [Heat gun / hair dryer](https://www.dickblick.com/products/wagner-studio-heat-tools/)
 - [Cutting Mat](https://www.amazon.com/US-Art-Supply-Professional-Scrapbooking/dp/B00L5I8RKQ/ref=sr_1_17?keywords=cutting+mat&qid=1583951607&sr=8-17)
+
+### Cardboard Tutorials
+
+How to make a cardboard prototype:   
+https://www.youtube.com/watch?v=k_9Q-KDSb9o
+
+Cardboard Modeling:   
+https://web.archive.org/web/20180804234742/http://cardboardmodeling.com/
+
+Cardboard techniques:   
+http://www.judepullen.com/designmodelling/card-techniques/
+
+Fusion 360 - 3D Modeling for Cardboard Prototypes:   
+https://www.youtube.com/watch?v=kMjmMJSLYhk
+
+Fusion 360 - Slicer:   
+https://www.autodesk.com/products/fusion-360/blog/quick-tip-slicer-fusion-360/
