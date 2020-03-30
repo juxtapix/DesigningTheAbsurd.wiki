@@ -32,7 +32,7 @@ _Mechanisms_
 
 ### Cardboard Resources
 
-Are.na Inspiration:
+Are.na Inspiration:   
 https://www.are.na/macumba-collective/cardboard-prototypes
 
 How to make a cardboard prototype:   
