@@ -25,7 +25,7 @@ _Mechanisms_
 - [Plastic Pop Rivets for Cardboard](https://www.adafruit.com/product/3822)
 
 
-**Optional:**   
+_Optional_   
 - [Worbla - black or tan](https://www.dickblick.com/products/worblas-finest-art/)
 - [Heat gun / hair dryer](https://www.dickblick.com/products/wagner-studio-heat-tools/)
 - [Cutting Mat](https://www.amazon.com/US-Art-Supply-Professional-Scrapbooking/dp/B00L5I8RKQ/ref=sr_1_17?keywords=cutting+mat&qid=1583951607&sr=8-17)
