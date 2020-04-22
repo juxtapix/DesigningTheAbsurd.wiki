@@ -75,7 +75,7 @@ This is a production heavy four-credit course, where students will learn about i
 
 ### #10: Remote Pin-UP & Demo (04/08/20)
 - Pin-up and discussion: Absurd Wearable
-- [Assignment:](https://github.com/juxtapix/DesigningTheAbsurd/wiki/10.-PinUp#final-assignment)Absurd Final
+- [Assignment:](https://github.com/juxtapix/DesigningTheAbsurd/wiki/10.-PinUp#final-assignment) Absurd Final
 
 ### #11: Absurd Functions (04/15/20)
 - Absurd ways of doing things / Doing things the hard way
