@@ -83,6 +83,7 @@ This is a production heavy four-credit course, where students will learn about i
 
 ### #12: Pin up (04/22/20)
 - Absurd Final - Pin up
+- [Zine Template](https://drive.google.com/open?id=1R-f1gkh-RGktOZDqZ1HlcLysNA6uiXWh)
 
 ### #13: Absurd Interactions (04/29/20)
 - User Experience / Interaction Design / Interfaces
