@@ -81,12 +81,12 @@ This is a production heavy four-credit course, where students will learn about i
 - Absurd ways of doing things / Doing things the hard way
 - DEMO: Flexures / Actuators / Delrin Techniques / Inserts
 
-### #12: Details (04/22/20)
-- The devil is in the details
-- DEMO: Details and Graphics (UV / FOIL / etc)
+### #12: Pin up (04/22/20)
+- Absurd Final - Pin up
 
 ### #13: Absurd Interactions (04/29/20)
 - User Experience / Interaction Design / Interfaces
+- The devil is in the details
 - Work Session / Help Session
 
 ### #14: Remote Pin-UP (05/06/20)
