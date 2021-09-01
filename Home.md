@@ -1,8 +1,9 @@
 # Designing The Absurd
 
-Pedro Oliveira   
-pedro.itp(at)nyu.edu   
-NYU ITP, Spring 2020   
+Pedro Oliveira  
+pedro.itp(at)nyu.edu  
+NYU ITP, Spring 2020  
+Thursday 3:30-6:00pm  
 
 ## Overview
 
@@ -12,32 +13,30 @@ In this 14-week studio format class, students will develop gadgets, inventions, 
 
 This is a production heavy four-credit course, where students will learn about industrial design and tangible interactions.
 
-:warning: **NOTE: This Syllabus was updated for remote instruction**
-
 
 ## Syllabus
 
-### #1: Introduction to Absurd Design (01/29/20)
+### #1: Introduction to Absurd Design (09/02/21)
 - Goals and Requirements
 - Introduction to Absurd Thinking
-- In-Class Exercise: Absurd-Invention-Telephone
-- [Assignment:](https://github.com/juxtapix/DesigningTheAbsurd/wiki/01.-Absurd-Design#assignment) Phone Add-on *Due: 02/19/20 Week 4*
+- In-Class Exercise: telephone
+- Assignment: Phone Add-on *Due: 09/23/21 Week 4*
 
-### #2: Chindogu (02/05/20)
+### #2: Chindogu (09/09/21)
 - Chindogu Tenets
-- In-Class Workshop: Intro to DTMF
-- [Skill Building (Mini-Assignment)](https://github.com/juxtapix/DesigningTheAbsurd/wiki/02.-Chindogu#mini-assignment)
+- In- Class Workshop: Intro to DTMF
+- Mini Assignment
 
-### #3: Ideation (02/12/20)
+### #3: Ideation (09/16/21)
 - Design Fiction / Speculative Design
-- In-Class Workshop: Ideation
+- In- Class Workshop: Dollar Store Ideation
 
-### #4: Intro to Form & Pin-up (02/19/20)
+### #4: Intro to Form & Pin-up (09/23/21)
 - Understanding and dissecting form
 - Pinup: Phone add-on assignment
-- [Assignment:](https://github.com/juxtapix/DesigningTheAbsurd/wiki/04.-Intro-to-Form#assignment) Remote controlled *Due: 03/11/20 Week 7*
+- Assignment: Remote controlled *Due: 10/14/21 Week 7*
 
-### #5: Design Foundation (02/26/20)
+### #5: Design Foundation (09/30/21)
 - Principals of Design
 - Form Follows Function
 - Proportions / Scale / Gestures / Foundation
@@ -45,82 +44,97 @@ This is a production heavy four-credit course, where students will learn about i
 - Intro to prototyping / model-making
 - DEMO: Kitbashing / Sketchbuilding / Vacuum Form
 
-### #6: Color Materials & Finishes - CMF (03/04/20)
+### #6: Color Materials & Finishes - CMF (10/07/21)
 - Intro to Colors Materials and Finishes
 - Swatches and Materials Paring
 - DEMO: Airbrush / Finishing
 
-### #7: Critique (03/11/20)
+### #7: Critique (10/14/21)
 - Presentation: Remote Controlled
-- [Skill Building (Mini-Assignment)](https://github.com/juxtapix/DesigningTheAbsurd/wiki/07.-Critique#mini-assignment)
+- Assignment: All In One Brand *Due: 11/11/21 Week 11*
 
 
----
-
-###  SPRING BREAK
-
----
-
-# Remote Classes
-
-### #8: Prosthetics & Appendages (03/25/19)
-- Aesthetics / Usability / Prosthetics
-- Ergonomics (Physical / Cognitive)
-- DEMO: Thermoplastic / Worbla / Splinting Material
-- [Assignment:](https://github.com/juxtapix/DesigningTheAbsurd/wiki/08.-Prosthetics-&-Appendages#assignment) Absurd Wearable *Due: 04/08/20 Week 10*
-
-### #9: Absurd Forms (04/01/20)
+### #8: Absurd Forms (10/21/21)
 - Radical Design / Memphis Group / Studio Alchimia
 - Readymades
+- Skill Building (Mini-Assignment)
 
-### #10: Remote Pin-UP & Demo (04/08/20)
-- Pin-up and discussion: Absurd Wearable
-- [Assignment:](https://github.com/juxtapix/DesigningTheAbsurd/wiki/10.-PinUp#final-assignment) Absurd Final
-
-### #11: Absurd Functions (04/15/20)
+### #9: Absurd Functions (10/28/21)
 - Absurd ways of doing things / Doing things the hard way
 - DEMO: Flexures / Actuators / Delrin Techniques / Inserts
 
-### #12: Pin up (04/22/20)
-- Absurd Final - Pin up
-- [Zine Template](https://drive.google.com/open?id=1R-f1gkh-RGktOZDqZ1HlcLysNA6uiXWh)
-
-### #13: Absurd Interactions (04/29/20)
-- User Experience / Interaction Design / Interfaces
+### #10: Details (11/04/21)
 - The devil is in the details
+- DEMO: Detail and Graphics (UV / FOIL / etc)
+
+### #11: Critique (11/11/21)
+- Presentation and Critique: Same Brand Chindogu
+- Assignment: Wearable *Due: 12/09/21 Week 14*
+
+### #12: Prosthetics & Appendages (11/18/21)
+- Aesthetics / Usability / Prosthetics
+- Ergonomics (Physical / Cognitive)
+- DEMO: Thermoplastic / Worbla / Splinting Material
+
+###  ----- THANKSGIVING BREAK (11/25/20)
+
+### #13: Absurd Interactions (12/02/21)
+- User Experience / Interaction Design / Interfaces
 - Work Session / Help Session
 
-### #14: Remote Pin-UP (05/06/20)
-- Pin-up and discussion
+### #14: Pin-up (12/09/21)
+- Pin-up and discussion: Wearable
 
 
 ## Requirements
 
-**Pre-requisites**  
-Prerequisites include an open mind, the drive to make, and physical computing.
+**PRE-REQUISITES**  
+Prerequisites include an open mind, the drive to make, and Physical Computing.
 
-**Assessment**  
+**ASSESSMENT**  
 Class Participation: **40%**  
-Assignments: **60%**   
-   
+Assignments: **60%**    
+
 More than two absences will result in a failing grade. Arriving to two classes more than 15 minutes late counts as an absence. Please notify me as early as possible if you are unable to come to class. Assignments should be posted online 24h before the class.
 
 Please see ITP's statement on Pass/Fail which states that a "Pass" is equivalent to an "A" or a "B" while anything less would be considered a "Fail".
 
-**Conduct**  
-This class meets every Wednesday from 3:20pm to 5:50pm. Please be punctual and respectful. Assignment due dates are hard deadlines. Laptops must be closed while fellow classmates are presenting work. Please be respectful with each other.
+**CONDUCT**  
+This class meets in-person every Thursday from 3:20pm to 5:50pm. Please be punctual and respectful. Assignment due dates are hard deadlines. Laptops must be closed while fellow classmates are presenting work. Please be respectful with each other.
 
-**Statement of Academic Integrity**  
+**PARTICIPATION**  
+This class will be highly participatory. You are expected to contribute to discussions, give feedback to your peers, and otherwise fully participate in class.
+
+**TEACHING STYLE**  
+Classes will be a mixture of in-person synchronous lectures, workshops, pinups, discussions, hands-on demos, and asynchronous tutorials/materials.
+
+**INCLUSIVITY**  
+This class is a harassment-free, and inclusive space for everyone, regardless of gender, sexual orientation, gender identity or expression, disability, physical appearance, age, race, ethnicity, political affiliation, national origin, or religion — and not limited to these aspects. [ITP/IMA - Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
+
+**ASSIGNMENTS & DELIVERABLES**  
+There will be regular deliverables that are relevant to the class material. Your process must be documented (written description, photos, screenshots, screen recording and video all qualify based on the assignment) on the class blog. Each deliverable is due by class time one week after they are assigned unless stated otherwise.
+
+It is expected that you will spend 6 to 8 hours a week on the class outside of class itself. This will include reviewing material, reading, watching videos, developing your project and so on. Please budget your time accordingly.
+
+Each deliverable will be marked as complete (full credit), partially complete (half credit), or incomplete (no credit). To be complete an assignment should meet the criteria specified in the syllabus including documentation. If significant portions are simply not attempted or the assignment is turned in late (up to 1 week) then it may be marked partially complete. If it is more than a week late, not turned in, or an attempt isn’t made to meet the criteria specified it will be marked incomplete.
+
+Grading will follow the same guidelines as above; on time and meeting the criteria specified will be marked as complete. Late (up to 1 week) or partially completed work will be given half credit. Work that is more than a week late, not turned in, or fails to meet the criteria specified will be given no credit.
+
+**STATEMENT OF ACADEMIC INTEGRITY**  
 Plagiarism is presenting someone else’s work as though it were your own. More specifically, plagiarism is to present as your own: A sequence of words quoted without quotation marks from another writer or a paraphrased passage from another writer’s work or facts, ideas or images composed by someone else.
 
-**Statement of Principle**  
+**STATEMENT OF PRINCIPLE**  
 The core of the educational experience at the Tisch School of the Arts is the creation of original academic and artistic work by students for the critical review of faculty members. It is therefore of the utmost importance that students at all times provide their instructors with an accurate sense of their current abilities and knowledge in order to receive appropriate constructive criticism and advice. Any attempt to evade that essential, transparent transaction between instructor and student through plagiarism or cheating is educationally self-defeating and a grave violation of Tisch School of the Arts community standards. For all the details on plagiarism, please refer to page 10 of the Tisch School of the Arts, Policies and Procedures Handbook, which can be found online at: http://students.tisch.nyu.edu/page/home.html
 
-**Statement on Accessibility**  
-Please feel free to make suggestions to your instructor about ways in which this class could become more accessible to you. Academic accommodations are available for students with documented disabilities. Please contact the Moses Center for Students with Disabilities at 212 998-4980 for further information.
-Statement on Counseling and Wellness
+**STATEMENT ON USE OF ELECTRONIC DEVICES**  
+Laptops will be an essential part of the course and may be used in class during workshops and for taking notes in lecture. Laptops must be closed during class discussions and student presentations. Phone use in class is strictly prohibited unless directly related to a presentation of your own work or if you are asked to do so as part of the curriculum. Please be respectful with each other.
 
-Your health and safety are a priority at NYU. If you experience any health or mental health issues during this course, we encourage you to utilize the support services of the 24/7 NYU Wellness Exchange 212-443-9999. Also, all students who may require an academic accommodation due to a qualified disability, physical or mental, please register with the Moses Center 212-998-4980. Please let your instructor know if you need help connecting to these resources.
+**ACCESSIBILITY**   
+Academic accommodations are available for students with documented disabilities. Please contact the Moses Center for Students with Disabilities at 212 998-4980 for further information.
 
-**Statement on use of Electronic Devices**  
-Laptops will be an essential part of the course and may be used in class during workshops and for taking notes in lecture. Laptops must be closed during class discussions and student presentations. Phone use in class is strictly prohibited unless directly related to a presentation of your own work or if you are asked to do so as part of the curriculum.
+**WELLNESS**   
+Your health and safety are a priority at NYU.  If you experience any health or mental health issues during this course, we encourage you to utilize the support services of the 24/7  NYUWellness Exchange 212-443-9999.
+
+**PRIVACY**   
+This is a safe space where everyone is welcome to participate, learn and share. Students are expected to respect each others privacy, both on-line and in-person. While taking this class students, instructors and guests agree to not record, capture, or take snapshots, unless previously agreed upon.
+Recordings will be made for accommodation purposes only and will not be published online or shared otherwise.
