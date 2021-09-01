@@ -100,7 +100,7 @@ More than two absences will result in a failing grade. Arriving to two classes m
 Please see ITP's statement on Pass/Fail which states that a "Pass" is equivalent to an "A" or a "B" while anything less would be considered a "Fail".
 
 **CONDUCT**  
-This class meets in-person every Thursday from 3:20pm to 5:50pm. Please be punctual and respectful. Assignment due dates are hard deadlines. Laptops must be closed while fellow classmates are presenting work. Please be respectful with each other.
+This class meets in-person every Thursday from 3:30pm to 6:00pm. Please be punctual and respectful. Assignment due dates are hard deadlines. Laptops must be closed while fellow classmates are presenting work. Please be respectful with each other.
 
 **PARTICIPATION**  
 This class will be highly participatory. You are expected to contribute to discussions, give feedback to your peers, and otherwise fully participate in class.
