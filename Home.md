@@ -17,27 +17,27 @@ This is a production heavy four-credit course, where students will learn about i
 
 ## Syllabus
 
-### #1: Introduction to Absurd Design (09/02/21)
+### #1: Introduction to Absurd Design (09/01/22)
 - Goals and Requirements
 - Introduction to Absurd Thinking
 - In-Class Exercise: telephone
-- Assignment: Phone Add-on *Due: 09/23/21 Week 4*
+- Assignment: Phone Add-on *Due: Week 4*
 
-### #2: Chindogu (09/09/21)
+### #2: Chindogu (09/08/22)
 - Chindogu Tenets
 - In- Class Workshop: Intro to DTMF
 - Mini Assignment
 
-### #3: Ideation (09/16/21)
+### #3: Ideation (09/15/22)
 - Design Fiction / Speculative Design
 - In- Class Workshop: Dollar Store Ideation
 
-### #4: Intro to Form & Pin-up (09/23/21)
+### #4: Intro to Form & Pin-up (09/22/22)
 - Understanding and dissecting form
 - Pinup: Phone add-on assignment
-- Assignment: Remote controlled *Due: 10/14/21 Week 7*
+- Assignment: Remote controlled *Due: Week 7*
 
-### #5: Design Foundation (09/30/21)
+### #5: Design Foundation (09/29/22)
 - Principals of Design
 - Form Follows Function
 - Proportions / Scale / Gestures / Foundation
@@ -45,45 +45,43 @@ This is a production heavy four-credit course, where students will learn about i
 - Intro to prototyping / model-making
 - DEMO: Kitbashing / Sketchbuilding / Vacuum Form
 
-### #6: Color Materials & Finishes - CMF (10/07/21)
+### #6: Color Materials & Finishes - CMF (10/06/22)
 - Intro to Colors Materials and Finishes
 - Swatches and Materials Paring
 - DEMO: Airbrush / Finishing
 
-### #7: Critique (10/14/21)
+### #7: Critique (10/13/22)
 - Presentation: Remote Controlled
-- Assignment: All In One Brand *Due: 11/11/21 Week 11*
+- Assignment: All In One Brand *Due: Week 11*
 
 
-### #8: Absurd Forms (10/21/21)
+### #8: Absurd Forms (10/20/22)
 - Radical Design / Memphis Group / Studio Alchimia
 - Readymades
 - Skill Building (Mini-Assignment)
 
-### #9: Absurd Functions (10/28/21)
+### #9: Absurd Functions (10/27/22)
 - Absurd ways of doing things / Doing things the hard way
 - DEMO: Flexures / Actuators / Delrin Techniques / Inserts
 
-### #10: Details (11/04/21)
+### #10: Details (11/03/22)
 - The devil is in the details
 - DEMO: Detail and Graphics (UV / FOIL / etc)
 
-### #11: Critique (11/11/21)
+### #11: Critique (11/10/22)
 - Presentation and Critique: Same Brand Chindogu
-- Assignment: Wearable *Due: 12/09/21 Week 14*
+- Assignment: Wearable *Due: Week 14*
 
-### #12: Prosthetics & Appendages (11/18/21)
+### #12: Prosthetics & Appendages (11/17/22)
 - Aesthetics / Usability / Prosthetics
 - Ergonomics (Physical / Cognitive)
 - DEMO: Thermoplastic / Worbla / Splinting Material
 
-###  ----- THANKSGIVING BREAK (11/25/20)
-
-### #13: Absurd Interactions (12/02/21)
+### #13: Absurd Interactions (12/01/22)
 - User Experience / Interaction Design / Interfaces
 - Work Session / Help Session
 
-### #14: Pin-up (12/09/21)
+### #14: Pin-up (12/08/22)
 - Pin-up and discussion: Wearable
 
 
