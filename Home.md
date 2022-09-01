@@ -55,7 +55,7 @@ This is a production heavy four-credit course, where students will learn about i
 - Assignment: All In One Brand *Due: Week 11*
 
 
-### #8: Absurd Forms (10/20/22)
+### #8: Absurd Forms (10/20/22) :warning:
 - Radical Design / Memphis Group / Studio Alchimia
 - Readymades
 - Skill Building (Mini-Assignment)
