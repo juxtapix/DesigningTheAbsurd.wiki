@@ -90,6 +90,8 @@ This is a production heavy four-credit course, where students will learn about i
 **PRE-REQUISITES**  
 Prerequisites include an open mind, the drive to make, and Physical Computing.
 
+:warning: _Shop Safety is mandatory_ :warning:
+
 **ASSESSMENT**  
 Class Participation: **40%**  
 Assignments: **60%**    
