@@ -3,7 +3,7 @@
 Pedro Oliveira  
 pedro.itp(at)nyu.edu  
 [Office hours](https://itp.nyu.edu/help/office-hours/)   
-NYU ITP, Fall 2022  
+NYU ITP, Fall 2023  
 Thursday 3:20-5:50pm  
 
 ## Overview
@@ -17,27 +17,27 @@ This is a production heavy four-credit course, where students will learn about i
 
 ## Syllabus
 
-### #1: Introduction to Absurd Design (09/01/22)
+### #1: Introduction to Absurd Design (09/07/23)
 - Goals and Requirements
 - Introduction to Absurd Thinking
 - In-Class Exercise: telephone
 - Assignment: Phone Add-on *Due: Week 4*
 
-### #2: Chindogu (09/08/22)
+### #2: Chindogu (09/14/23)
 - Chindogu Tenets
 - In- Class Workshop: Intro to DTMF
 - Mini Assignment
 
-### #3: Ideation (09/15/22)
+### #3: Ideation (09/21/23)
 - Design Fiction / Speculative Design
 - In- Class Workshop: Dollar Store Ideation
 
-### #4: Intro to Form & Pin-up (09/22/22)
+### #4: Intro to Form & Pin-up (09/28/23)
 - Understanding and dissecting form
 - Pinup: Phone add-on assignment
 - Assignment: Remote controlled *Due: Week 7*
 
-### #5: Design Foundation (09/29/22)
+### #5: Design Foundation (10/05/23)
 - Principals of Design
 - Form Follows Function
 - Proportions / Scale / Gestures / Foundation
@@ -45,43 +45,47 @@ This is a production heavy four-credit course, where students will learn about i
 - Intro to prototyping / model-making
 - DEMO: Kitbashing / Sketchbuilding / Vacuum Form
 
-### #6: Color Materials & Finishes - CMF (10/06/22)
+### #6: Color Materials & Finishes - CMF (10/12/23)
 - Intro to Colors Materials and Finishes
 - Swatches and Materials Paring
 - DEMO: Airbrush / Finishing
 
-### #7: Critique (10/13/22)
+### #7: Critique (10/19/23)
 - Presentation: Remote Controlled
 - Assignment: All In One Brand *Due: Week 11*
 
 
-### #8: Absurd Forms (10/20/22) :warning:
+### #8: Absurd Forms (10/26/23)
 - Radical Design / Memphis Group / Studio Alchimia
 - Readymades
 - Skill Building (Mini-Assignment)
 
-### #9: Absurd Functions (10/27/22)
+### #9: Absurd Functions (11/02/23)
 - Absurd ways of doing things / Doing things the hard way
 - DEMO: Flexures / Actuators / Delrin Techniques / Inserts
 
-### #10: Details (11/03/22)
+### #10: Details (11/09/23)
 - The devil is in the details
 - DEMO: Detail and Graphics (UV / FOIL / etc)
 
-### #11: Critique (11/10/22)
+### #11: Critique (11/16/23)
 - Presentation and Critique: Same Brand Chindogu
-- Assignment: Wearable *Due: Week 14*
+- Assignment: Wearable *Due: Week 14* <br><br>   
 
-### #12: Prosthetics & Appendages (11/17/22)
+  
+:warning:  **Thanksgiving - No class (11/23/23)** <br><br> 
+
+
+### #12: Prosthetics & Appendages (11/30/23)
 - Aesthetics / Usability / Prosthetics
 - Ergonomics (Physical / Cognitive)
 - DEMO: Thermoplastic / Worbla / Splinting Material
 
-### #13: Absurd Interactions (12/01/22)
+### #13: Absurd Interactions (12/07/23)
 - User Experience / Interaction Design / Interfaces
 - Work Session / Help Session
 
-### #14: Pin-up (12/08/22)
+### #14: Pin-up (12/14/23)
 - Pin-up and discussion: Wearable
 
 
