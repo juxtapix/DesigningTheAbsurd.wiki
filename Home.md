@@ -116,6 +116,9 @@ Classes will be a mixture of in-person synchronous lectures, workshops, pinups, 
 **INCLUSIVITY**  
 This class is a harassment-free, and inclusive space for everyone, regardless of gender, sexual orientation, gender identity or expression, disability, physical appearance, age, race, ethnicity, political affiliation, national origin, or religion — and not limited to these aspects. [ITP/IMA - Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
 
+**TERMINOLOGY**
+The field of Electronics, Electrical Engineering, and Technology in general, has traditionally presented outdated, archaic, problematic, ableist, and racist language. This class will make use of inclusive and gender-neutral terminology. [Suggestions/Alternatives](Terminology)
+
 **ASSIGNMENTS & DELIVERABLES**  
 There will be regular deliverables that are relevant to the class material. Your process must be documented (written description, photos, screenshots, screen recording and video all qualify based on the assignment) on the class blog. Each deliverable is due by class time one week after they are assigned unless stated otherwise.
 
