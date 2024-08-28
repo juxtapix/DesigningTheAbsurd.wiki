@@ -17,18 +17,18 @@ This is a production heavy four-credit course, where students will learn about i
 
 ## Syllabus
 
-### #1: Introduction to Absurd Design (09/07/23)
+### #1: Introduction to Absurd Design
 - Goals and Requirements
 - Introduction to Absurd Thinking
 - In-Class Exercise: telephone
 - Assignment: Phone Add-on *Due: Week 4*
 
-### #2: Chindogu (09/14/23)
+### #2: Chindogu
 - Chindogu Tenets
 - In- Class Workshop: Intro to DTMF
 - Mini Assignment
 
-### #3: Ideation (09/21/23)
+### #3: Ideation
 - Design Fiction / Speculative Design
 - In- Class Workshop: Dollar Store Ideation
 
@@ -37,7 +37,7 @@ This is a production heavy four-credit course, where students will learn about i
 - Pinup: Phone add-on assignment
 - Assignment: Remote controlled *Due: Week 7*
 
-### #5: Design Foundation (10/05/23)
+### #5: Design Foundation
 - Principals of Design
 - Form Follows Function
 - Proportions / Scale / Gestures / Foundation
@@ -45,30 +45,30 @@ This is a production heavy four-credit course, where students will learn about i
 - Intro to prototyping / model-making
 - DEMO: Kitbashing / Sketchbuilding / Vacuum Form
 
-### #6: Color Materials & Finishes - CMF (10/12/23)
+### #6: Color Materials & Finishes - CMF
 - Intro to Colors Materials and Finishes
 - Swatches and Materials Paring
 - DEMO: Airbrush / Finishing
 
-### #7: Critique (10/19/23)
+### #7: Critique
 - Presentation: Remote Controlled
 - Assignment: All In One Brand *Due: Week 11*
 
 
-### #8: Absurd Forms (10/26/23)
+### #8: Absurd Forms
 - Radical Design / Memphis Group / Studio Alchimia
 - Readymades
 - Skill Building (Mini-Assignment)
 
-### #9: Absurd Functions (11/02/23)
+### #9: Absurd Functions
 - Absurd ways of doing things / Doing things the hard way
 - DEMO: Flexures / Actuators / Delrin Techniques / Inserts
 
-### #10: Details (11/09/23)
+### #10: Details
 - The devil is in the details
 - DEMO: Detail and Graphics (UV / FOIL / etc)
 
-### #11: Critique (11/16/23)
+### #11: Critique
 - Presentation and Critique: Same Brand Chindogu
 - Assignment: Wearable *Due: Week 14* <br><br>   
 
@@ -76,16 +76,16 @@ This is a production heavy four-credit course, where students will learn about i
 :warning:  **Thanksgiving - No class (11/23/23)** <br><br> 
 
 
-### #12: Prosthetics & Appendages (11/30/23)
+### #12: Prosthetics & Appendages 
 - Aesthetics / Usability / Prosthetics
 - Ergonomics (Physical / Cognitive)
 - DEMO: Thermoplastic / Worbla / Splinting Material
 
-### #13: Absurd Interactions (12/07/23)
+### #13: Absurd Interactions 
 - User Experience / Interaction Design / Interfaces
 - Work Session / Help Session
 
-### #14: Pin-up (12/14/23)
+### #14: Pin-up
 - Pin-up and discussion: Wearable
 
 
