@@ -77,6 +77,8 @@ This is a production heavy four-credit course, where students will learn about i
 - Ergonomics (Physical / Cognitive)
 - DEMO: Thermoplastic / Worbla / Splinting Material
 
+<br>   
+
 :warning:  **Thanksgiving - No class (11/28/24)** <br><br> 
 
 ### #13: Absurd Interactions (12/05/24)
