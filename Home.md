@@ -17,27 +17,27 @@ This is a production heavy four-credit course, where students will learn about i
 
 ## Syllabus
 
-### #1: Introduction to Absurd Design
+### #1: Introduction to Absurd Design (09/05/24)
 - Goals and Requirements
 - Introduction to Absurd Thinking
 - In-Class Exercise: telephone
 - Assignment: Phone Add-on *Due: Week 4*
 
-### #2: Chindogu
+### #2: Chindogu (09/12/24)
 - Chindogu Tenets
 - In- Class Workshop: Intro to DTMF
 - Mini Assignment
 
-### #3: Ideation
+### #3: Ideation (09/19/24)
 - Design Fiction / Speculative Design
 - In- Class Workshop: Dollar Store Ideation
 
-### #4: Intro to Form & Pin-up (09/28/23)
+### #4: Intro to Form & Pin-up (09/26/24)
 - Understanding and dissecting form
 - Pinup: Phone add-on assignment
 - Assignment: Remote controlled *Due: Week 7*
 
-### #5: Design Foundation
+### #5: Design Foundation (10/03/24)
 - Principals of Design
 - Form Follows Function
 - Proportions / Scale / Gestures / Foundation
@@ -45,47 +45,45 @@ This is a production heavy four-credit course, where students will learn about i
 - Intro to prototyping / model-making
 - DEMO: Kitbashing / Sketchbuilding / Vacuum Form
 
-### #6: Color Materials & Finishes - CMF
+### #6: Color Materials & Finishes - CMF (10/10/24)
 - Intro to Colors Materials and Finishes
 - Swatches and Materials Paring
 - DEMO: Airbrush / Finishing
 
-### #7: Critique
+### #7: Critique (10/17/24)
 - Presentation: Remote Controlled
 - Assignment: All In One Brand *Due: Week 11*
 
 
-### #8: Absurd Forms
+### #8: Absurd Forms (10/24/24)
 - Radical Design / Memphis Group / Studio Alchimia
 - Readymades
 - Skill Building (Mini-Assignment)
 
-### #9: Absurd Functions
+### #9: Absurd Functions (10/31/24)
 - Absurd ways of doing things / Doing things the hard way
 - DEMO: Flexures / Actuators / Delrin Techniques / Inserts
 
-### #10: Details
+### #10: Details (11/07/24)
 - The devil is in the details
 - DEMO: Detail and Graphics (UV / FOIL / etc)
 
-### #11: Critique
+### #11: Critique (11/14/24)
 - Presentation and Critique: Same Brand Chindogu
 - Assignment: Wearable *Due: Week 14* <br><br>   
 
-  
-:warning:  **Thanksgiving - No class (11/23/23)** <br><br> 
-
-
-### #12: Prosthetics & Appendages 
+### #12: Prosthetics & Appendages (11/21/24)
 - Aesthetics / Usability / Prosthetics
 - Ergonomics (Physical / Cognitive)
 - DEMO: Thermoplastic / Worbla / Splinting Material
 
-### #13: Absurd Interactions 
+:warning:  **Thanksgiving - No class (11/28/24)** <br><br> 
+
+### #13: Absurd Interactions (12/05/24)
 - User Experience / Interaction Design / Interfaces
 - Work Session / Help Session
 
-### #14: Pin-up
+### #14: Pin-up (12/12/24)
 - Pin-up and discussion: Wearable
 
 
