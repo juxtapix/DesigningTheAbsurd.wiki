@@ -2,6 +2,6 @@
 ## [Class 01](01.-Absurd-Design)
 ## [Class 02](02.-Chindogu)
 ## [Class 03](03.-Ideation)
-## [Class](04.-Intro-to-Form-&-Pin‐up) 
+## [Class 04](04.-Intro-to-Form-&-Pin‐up) 
 ## [Blogs](Blogs)
 ## [Friday Workshops](Friday-Workshops)
