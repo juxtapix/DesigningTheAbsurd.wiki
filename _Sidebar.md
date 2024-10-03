@@ -3,5 +3,6 @@
 ## [Class 02](02.-Chindogu)
 ## [Class 03](03.-Ideation)
 ## [Class 04](04.-Intro-to-Form-&-Pin‐up) 
+## [Class 05](05.-Design-Foundation)
 ## [Blogs](Blogs)
 ## [Friday Workshops](Friday-Workshops)
