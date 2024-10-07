@@ -5,5 +5,5 @@
 ## [Class 04](04.-Intro-to-Form-&-Pin‐up) 
 ## [Class 05](05.-Design-Foundation)
 ## [Blogs](Blogs)
-## [Friday Workshops](Friday-Workshops)
 ## [Resources](Resources)
+## [Friday Workshops](Friday-Workshops)
