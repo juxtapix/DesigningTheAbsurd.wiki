@@ -6,3 +6,4 @@
 ## [Class 05](05.-Design-Foundation)
 ## [Blogs](Blogs)
 ## [Friday Workshops](Friday-Workshops)
+## [Resources](Resources)
