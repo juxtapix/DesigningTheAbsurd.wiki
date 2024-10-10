@@ -4,6 +4,7 @@
 ## [Class 03](03.-Ideation)
 ## [Class 04](04.-Intro-to-Form-&-Pin‐up) 
 ## [Class 05](05.-Design-Foundation)
+## [Class 06](06.-CMF)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
