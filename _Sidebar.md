@@ -6,6 +6,7 @@
 ## [Class 05](05.-Design-Foundation)
 ## [Class 06](06.-CMF)
 ## [Class 07](07.-Critique)
+## [Class 08](08.-Absurd-Forms)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
