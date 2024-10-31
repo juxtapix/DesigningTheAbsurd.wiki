@@ -7,6 +7,7 @@
 ## [Class 06](06.-CMF)
 ## [Class 07](07.-Critique)
 ## [Class 08](08.-Absurd-Forms)
+## [Class 09](09.-Absurd-Functions)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
