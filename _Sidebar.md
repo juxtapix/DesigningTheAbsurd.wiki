@@ -8,6 +8,7 @@
 ## [Class 07](07.-Critique)
 ## [Class 08](08.-Absurd-Forms)
 ## [Class 09](09.-Absurd-Functions)
+## [Class 10](10.-Details)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
