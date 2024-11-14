@@ -9,6 +9,7 @@
 ## [Class 08](08.-Absurd-Forms)
 ## [Class 09](09.-Absurd-Functions)
 ## [Class 10](10.-Details)
+## [Class 11](11.-Critique)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
