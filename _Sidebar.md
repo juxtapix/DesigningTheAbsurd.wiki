@@ -10,6 +10,7 @@
 ## [Class 09](09.-Absurd-Functions)
 ## [Class 10](10.-Details)
 ## [Class 11](11.-Critique)
+## [Class 12](12.-Prosthetics-&-Appendages)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
