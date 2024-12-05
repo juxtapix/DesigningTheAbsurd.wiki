@@ -11,6 +11,7 @@
 ## [Class 10](10.-Details)
 ## [Class 11](11.-Critique)
 ## [Class 12](12.-Prosthetics-&-Appendages)
+## [Class 13](13.-Absurd-Interactions)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
 ## [Friday Workshops](Friday-Workshops)
